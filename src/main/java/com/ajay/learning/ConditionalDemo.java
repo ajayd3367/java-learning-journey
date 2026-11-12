@@ -2,7 +2,7 @@ package com.ajay.learning;
 
 public class ConditionalDemo {
     public static void main(String[] args){
-        /*int number = 0;
+        int number = 0;
         if (number>0) {
             System.out.println("Number "+number+" is positive");
         } else if (number<0) {
@@ -10,11 +10,11 @@ public class ConditionalDemo {
         }
         else {
             System.out.println("Number "+number+" is zero");
-        }*/
+        }
 
-        //ConditionalDemo.marksToGrade();
+        ConditionalDemo.marksToGrade();
 
-        //ConditionalDemo.checkLogin();
+        ConditionalDemo.checkLogin();
 
         ConditionalDemo.simpleCalculator();
     }
