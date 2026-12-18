@@ -2,7 +2,7 @@ package com.ajay.learning;
 import java.util.Scanner;
 
 public class ScannerDemo {
-    static void main(String args[]) {
+    static void main(String[] args) {
 
    /* Scanner scanner = new Scanner(System.in);
 
@@ -17,10 +17,13 @@ public class ScannerDemo {
     System.out.println("You are " + age + " years old !");
 
     scanner.close();*/
-    ScannerDemo.madLibGame();
+    //ScannerDemo.madLibGame();
+
+        ScannerDemo sd = new ScannerDemo();
+        sd.madLibGame();
     }
 
-    public static void madLibGame() {
+    public void madLibGame() {
         Scanner scanner = new Scanner(System.in);
 
         String adjective1;
